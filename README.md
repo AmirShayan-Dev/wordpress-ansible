@@ -19,10 +19,11 @@ All tasks are automated and idempotent using proper Ansible role structure.
 - SSH access from controller to node  
 - Sudo privileges on target node  
 
----
+--- 
 
 ## Role Structure
 
+```text
 roles/wordpress/
 ├── defaults/
 │   └── main.yml
@@ -69,5 +70,6 @@ Example playbook (`site.yml`):
   roles:
     - wordpress
 
+---
 
 - ansible-playbook -i inventory site.yml
