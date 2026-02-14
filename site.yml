@@ -1,0 +1,7 @@
+---
+- name: deploy wordpress
+  hosts: wordpress
+  become: yes
+
+  roles:
+    - wordpress

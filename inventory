@@ -1,0 +1,2 @@
+[wordpress]
+192.168.64.17 ansible_user=ash
